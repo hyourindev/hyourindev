@@ -20,8 +20,3 @@ Built with TypeScript, Next.js, PostgreSQL and React Native. I work on all of it
 ## Background
 
 Systems programming in Rust and C, and full-stack web in TypeScript. I care about software that is fast, small and easy to operate.
-
-## Contact
-
-- Website: [hyourin.dev](https://hyourin.dev)
-- X: [@_hyourin](https://x.com/_hyourin)
