@@ -1,48 +1,27 @@
-<h1 align="center">hyourindev</h1>
+# Alberto Slavica
 
-<p align="center">
-  <strong>シニアソフトウェアエンジニア ・ 日本在住</strong>
-</p>
+Software engineer based in Japan. I build and run [Benkyu](https://benkyu.com) under the Mitoshi name.
 
-<p align="center">
-  <a href="https://animetana.com">animetana.com</a>
-</p>
+## Benkyu
 
----
+A way to learn Japanese from the things you already want to read and watch: a web app and a browser extension that share one account and one review schedule, with an iOS app on the way.
 
-### 自己紹介
+- Look up words in videos, books and manga, and turn them into review cards in one step
+- A built-in course of 2,000 words for people starting from zero
+- Spaced-repetition reviews that also work offline on the phone
 
-日本に住んでいるシニアソフトウェアエンジニアです。日本のオタク文化、アニメ、漫画が大好きで、その情熱から **[animetana.com](https://animetana.com)** を作りました。Astro、Hono、PostgreSQLで構築したアニメコミュニティプラットフォームです。
+Built with TypeScript, Next.js, PostgreSQL and React Native. I work on all of it: product, backend, clients and infrastructure.
 
-低レイヤーのシステムプログラミングからモダンなフロントエンドまで、幅広く開発しています。
+## Open source
 
-### 技術スタック
+- [nomic.c](https://github.com/hyourindev/nomic.c): Nomic Embed Text v1.5 in a single C file, with SIMD kernels and no dependencies
+- [Agim](https://github.com/hyourindev/Agim): a language and runtime for isolated AI agents
 
-```
-Rust       ████████████████████████░░   システム、CLIツール、高性能サービス
-C          ████████████████████░░░░░░   組み込み、低レイヤーシステム
-TypeScript ████████████████████████░░   フルスタックWeb、API、フロントエンド
-```
+## Background
 
-### プロジェクト
+Systems programming in Rust and C, and full-stack web in TypeScript. I care about software that is fast, small and easy to operate.
 
-- **[animetana.com](https://animetana.com)** — Astro + Hono + PostgreSQLで構築したアニメプラットフォーム
-- その他は[リポジトリ一覧](https://github.com/hyourindev?tab=repositories)をご覧ください
+## Contact
 
-### リンク
-
-<p>
-  <a href="https://animetana.com"><img src="https://img.shields.io/badge/animetana.com-visit-blue?style=for-the-badge" alt="animetana.com" /></a>
-  <a href="https://x.com/_hyourin"><img src="https://img.shields.io/badge/X-@__hyourin-000000?style=for-the-badge&logo=x" alt="X" /></a>
-  <a href="https://github.com/hyourindev"><img src="https://img.shields.io/badge/GitHub-hyourindev-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hyourindev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hyourindev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+- Website: [hyourin.dev](https://hyourin.dev)
+- X: [@_hyourin](https://x.com/_hyourin)
